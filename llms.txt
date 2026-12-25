@@ -67,9 +67,9 @@ transactions.
 - [PIP-82 — $1M Agentic Commerce Gas Program](https://www.linkedin.com/feed/update/urn:li:activity:7427757311714197504/) — a plain-English technical breakdown of the proposal.
 
 ## Selected partnerships
+- [Cloudflare](https://x.com/0xPolygon/status/2072766570892235079?s=20) — x402 payments for pages, datasets, APIs, and MCP tools through the Monetization Gateway.
 - [AgentMail](https://x.com/gada_akshat/status/2072803287729135874?s=20) — added Polygon as an x402-supported chain for machine-payable email.
 - [Mastercard](https://x.com/0xPolygon/status/2064707251886334302) — Polygon joined Agent Pay for Machines for trusted agent-to-agent payments.
-- [Cloudflare](https://x.com/0xPolygon/status/2072766570892235079?s=20) — x402 payments for pages, datasets, APIs, and MCP tools through the Monetization Gateway.
 - Additional service-provider, infrastructure, and ecosystem integrations.
 
 ## Contact
